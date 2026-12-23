@@ -10,6 +10,7 @@ import {
   faGoogle,
   faGoogleDrive,
 } from "@fortawesome/free-brands-svg-icons";
+import Link from "next/link";
 
 // Mock ticker data - purely decorative texture, not real market data.
 // Swap for a live feed later if you want it to mean something.
@@ -105,15 +106,24 @@ export default function LinksShowcase() {
         aria-hidden="true"
         className="relative z-20 w-full overflow-hidden border-b border-white/10 bg-black/60 backdrop-blur-sm"
       >
-        <div className={`flex whitespace-nowrap py-2 ${tickerReady ? "ticker-track" : ""}`}>
-          {[...TICKER_ITEMS, ...TICKER_ITEMS, ...TICKER_ITEMS].map((item, i) => (
-            <span key={i} className="mx-6 inline-flex items-center gap-2 text-xs font-mono tracking-wide">
-              <span className="text-gray-400">{item.symbol}</span>
-              <span className={item.up ? "text-emerald-400" : "text-rose-400"}>
-                {item.up ? "▲" : "▼"} {item.value}
+        <div
+          className={`flex whitespace-nowrap py-2 ${tickerReady ? "ticker-track" : ""}`}
+        >
+          {[...TICKER_ITEMS, ...TICKER_ITEMS, ...TICKER_ITEMS].map(
+            (item, i) => (
+              <span
+                key={i}
+                className="mx-6 inline-flex items-center gap-2 text-xs font-mono tracking-wide"
+              >
+                <span className="text-gray-400">{item.symbol}</span>
+                <span
+                  className={item.up ? "text-emerald-400" : "text-rose-400"}
+                >
+                  {item.up ? "▲" : "▼"} {item.value}
+                </span>
               </span>
-            </span>
-          ))}
+            ),
+          )}
         </div>
       </div>
 
@@ -138,7 +148,8 @@ export default function LinksShowcase() {
             </span>
           </h1>
           <p className="mx-auto max-w-xl text-lg text-gray-400">
-            One place for our community, courses, and resources. Pick where you'd like to go.
+            One place for our community, courses, and resources. Pick where
+            you'd like to go.
           </p>
         </div>
 
@@ -156,9 +167,12 @@ export default function LinksShowcase() {
               <span className="mb-2 inline-block rounded-full border border-cyan-500/40 bg-cyan-500/10 px-3 py-0.5 text-[11px] font-semibold text-cyan-300">
                 NEW
               </span>
-              <h2 className="text-2xl font-bold text-white">Get the Android App</h2>
+              <h2 className="text-2xl font-bold text-white">
+                Get the Android App
+              </h2>
               <p className="mt-1 max-w-md text-sm leading-6 text-gray-400">
-                Faster streaming, downloadable notes, and every course in one place on your phone.
+                Faster streaming, downloadable notes, and every course in one
+                place on your phone.
               </p>
             </div>
           </div>
@@ -174,12 +188,17 @@ export default function LinksShowcase() {
             <button
               key={link.id}
               onClick={() => handleLinkClick(link.url)}
-              style={{ animation: `fadeInUp 0.5s ease-out ${index * 0.08}s both` }}
+              style={{
+                animation: `fadeInUp 0.5s ease-out ${index * 0.08}s both`,
+              }}
               className="fade-up group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] p-5 text-left backdrop-blur-xl transition-all duration-300 hover:border-cyan-500/30 hover:bg-white/[0.07] focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-400"
             >
               <div className="relative flex items-start gap-4">
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-cyan-500/20 bg-cyan-500/10 transition-colors group-hover:border-cyan-500/40">
-                  <FontAwesomeIcon icon={link.icon} className="h-6 w-6 text-cyan-400" />
+                  <FontAwesomeIcon
+                    icon={link.icon}
+                    className="h-6 w-6 text-cyan-400"
+                  />
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="mb-1 flex items-center gap-2">
@@ -188,10 +207,14 @@ export default function LinksShowcase() {
                     </h3>
                     <ArrowRight className="h-4 w-4 -translate-x-1 text-cyan-400 opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100" />
                   </div>
-                  <p className="mb-2 text-sm text-gray-400">{link.description}</p>
+                  <p className="mb-2 text-sm text-gray-400">
+                    {link.description}
+                  </p>
                   <div className="flex items-center gap-1.5 text-xs text-gray-600">
                     <ExternalLink className="h-3 w-3 shrink-0" />
-                    <span className="truncate">{link.url.replace(/^https?:\/\//, "")}</span>
+                    <span className="truncate">
+                      {link.url.replace(/^https?:\/\//, "")}
+                    </span>
                   </div>
                 </div>
               </div>
@@ -200,8 +223,19 @@ export default function LinksShowcase() {
         </div>
 
         {/* Footer */}
-        <div className="mt-14 text-center text-sm text-gray-600">
-          Global Trading Academy
+        <div className="border-t border-gray-800/50 backdrop-blur-xl text-center">
+          <div className="max-w-7xl mx-auto px-4 py-8">
+            <p className="text-gray-500 text-sm mt-6">
+              © {new Date().getFullYear()} Global Trading Academy. All rights
+              reserved.{" "}
+              <Link
+                href="/privacy-policy"
+                className="text-blue-600 hover:underline"
+              >
+                Privacy Policy
+              </Link>
+            </p>
+          </div>
         </div>
       </div>
     </div>

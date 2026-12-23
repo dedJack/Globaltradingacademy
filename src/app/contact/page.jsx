@@ -10,6 +10,7 @@ import {
   Briefcase,
 } from "lucide-react";
 import toast from "react-hot-toast";
+import Link from "next/link";
 
 const Contact = () => {
   const [scrollY, setScrollY] = useState(0);
@@ -287,12 +288,18 @@ const Contact = () => {
         </div>
 
         {/* Footer */}
-        <div className="border-t border-gray-800/50 backdrop-blur-xl">
+        <div className="border-t border-gray-800/50 backdrop-blur-xl text-center">
           <div className="max-w-7xl mx-auto px-4 py-8">
-            <p className="text-center text-gray-500 text-sm">
-              © {new Date().getFullYear()} Global Trading Academy. All rights
-              reserved.
-            </p>
+            <p className="text-gray-500 text-sm mt-6">
+            © {new Date().getFullYear()} Global Trading Academy. All rights
+            reserved.{" "}
+            <Link
+              href="/privacy-policy"
+              className="text-blue-600 hover:underline"
+            >
+              Privacy Policy
+            </Link>
+          </p>
           </div>
         </div>
       </div>

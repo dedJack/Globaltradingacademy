@@ -1,8 +1,9 @@
 'use client';
 
+
 import React, { useState } from 'react';
 import { X, TrendingUp, DollarSign, BarChart3, LineChart, Bitcoin, Shield, Repeat, Target, Brain, GraduationCap, Users, Briefcase } from 'lucide-react';
-
+import Link from 'next/link';
 const benefitsData = [
   {
     title: 'Forex Market',
@@ -422,10 +423,20 @@ export default function Benefits() {
 
       {/* Footer */}
       <footer className="bg-gray-950 border-t border-gray-800 py-8 mt-16">
-        <div className="max-w-7xl mx-auto px-4 text-center text-gray-400">
-          <p className="text-lg">© 2024 Trading Academy. All rights reserved.</p>
-          <p className="text-sm mt-2">Empowering traders with knowledge and skills</p>
-        </div>
+        <div className="border-t border-gray-800/50 backdrop-blur-xl text-center">
+          <div className="max-w-7xl mx-auto px-4 ">
+            <p className="text-gray-500 text-sm ">
+            © {new Date().getFullYear()} Global Trading Academy. All rights
+            reserved.{" "}
+            <Link
+              href="/privacy-policy"
+              className="text-blue-600 hover:underline"
+            >
+              Privacy Policy
+            </Link>
+          </p>
+          </div>
+          </div>
       </footer>
     </div>
   );

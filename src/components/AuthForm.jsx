@@ -166,14 +166,7 @@ export default function AuthForm({ mode = "signup" }) {
                 <div className="hidden lg:flex lg:w-1/2 flex-col justify-center px-8 xl:px-16 py-12">
                     <div className="max-w-md mx-auto w-full">
                         {/* Logo */}
-                        <div className="flex items-center mb-6 lg:mb-8">
-                            <div className="w-10 h-10 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 rounded-lg flex items-center justify-center mr-3 flex-shrink-0">
-                                <TrendingUp className="w-6 h-6 text-gray-900" />
-                            </div>
-                            <h1 className="text-xl lg:text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 bg-clip-text text-transparent">
-                                TradePro
-                            </h1>
-                        </div>
+                        
 
                         <h2 className="text-3xl lg:text-4xl font-bold mb-4 lg:mb-6 leading-tight">
                             Start Your Trading Journey

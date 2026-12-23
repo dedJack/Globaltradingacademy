@@ -15,6 +15,7 @@ import ParticleBackground from "../components/ParticleBackground";
 import { useRouter } from "next/navigation";
 import toast from "react-hot-toast";
 import Image from "next/image";
+import Link from "next/link";
 
 const Home = () => {
   const [mounted, setMounted] = useState(false);
@@ -241,61 +242,63 @@ const Home = () => {
               Get In Touch
             </h2>
             <p className="text-xl text-gray-400">
-              Ready to start your trading journey? Contact Global Trading Academy today!
+              Ready to start your trading journey? Contact Global Trading
+              Academy today!
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12">
             {/* Contact Info */}
             <div className="space-y-8">
-  <a
-    href="tel:+919202103433"
-    className="flex items-center space-x-4 group cursor-pointer"
-  >
-    <div className="bg-blue-600/20 p-3 rounded-lg group-hover:bg-blue-600/30 transition-colors duration-300">
-      <Phone size={24} className="text-blue-400" />
-    </div>
-    <div>
-      <h3 className="font-semibold text-white">Phone</h3>
-      <p className="text-gray-400 group-hover:text-blue-400 transition-colors">
-        +91 92021 03433
-      </p>
-    </div>
-  </a>
+              <a
+                href="tel:+919202103433"
+                className="flex items-center space-x-4 group cursor-pointer"
+              >
+                <div className="bg-blue-600/20 p-3 rounded-lg group-hover:bg-blue-600/30 transition-colors duration-300">
+                  <Phone size={24} className="text-blue-400" />
+                </div>
+                <div>
+                  <h3 className="font-semibold text-white">Phone</h3>
+                  <p className="text-gray-400 group-hover:text-blue-400 transition-colors">
+                    +91 92021 03433
+                  </p>
+                </div>
+              </a>
 
-  <a
-    href="mailto:Teamglobaltradingacademy@gmail.com"
-    className="flex items-center space-x-4 group cursor-pointer"
-  >
-    <div className="bg-purple-600/20 p-3 rounded-lg group-hover:bg-purple-600/30 transition-colors duration-300">
-      <Mail size={24} className="text-purple-400" />
-    </div>
-    <div>
-      <h3 className="font-semibold text-white">Email</h3>
-      <p className="text-gray-400 group-hover:text-purple-400 transition-colors">
-        Teamglobaltradingacademy@gmail.com
-      </p>
-    </div>
-  </a>
+              <a
+                href="mailto:Teamglobaltradingacademy@gmail.com"
+                className="flex items-center space-x-4 group cursor-pointer"
+              >
+                <div className="bg-purple-600/20 p-3 rounded-lg group-hover:bg-purple-600/30 transition-colors duration-300">
+                  <Mail size={24} className="text-purple-400" />
+                </div>
+                <div>
+                  <h3 className="font-semibold text-white">Email</h3>
+                  <p className="text-gray-400 group-hover:text-purple-400 transition-colors">
+                    Teamglobaltradingacademy@gmail.com
+                  </p>
+                </div>
+              </a>
 
-  <a
-    href="https://maps.google.com/?q=1st+Floor+Aditya+Tower+opp.+90+degree+fitness+gym+Dayalband+Bilaspur+Chhattisgarh+495001"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="flex items-center space-x-4 group cursor-pointer"
-  >
-    <div className="bg-pink-600/20 p-3 rounded-lg group-hover:bg-pink-600/30 transition-colors duration-300">
-      <MapPin size={24} className="text-pink-400" />
-    </div>
-    <div>
-      <h3 className="font-semibold text-white">Location</h3>
-      <p className="text-gray-400 group-hover:text-pink-400 transition-colors">
-        1st Floor, Aditya Tower, opp. 90 degree fitness gym, Dayalband,
-        Bilaspur, Chhattisgarh 495001
-      </p>
-    </div>
-  </a>
-</div>
+              <a
+                href="https://maps.app.goo.gl/jQavoPHfBaA17TMMA"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center space-x-4 group cursor-pointer"
+              >
+                <div className="bg-pink-600/20 p-3 rounded-lg group-hover:bg-pink-600/30 transition-colors duration-300">
+                  <MapPin size={24} className="text-pink-400" />
+                </div>
+                <div>
+                  <h3 className="font-semibold text-white">Location</h3>
+                  <p className="text-gray-400 group-hover:text-pink-400 transition-colors">
+                    S7, Second Floor, Swarn Plaza,
+                Vasant Vihar Chowk, Bilaspur,
+                Chhattisgarh, India.
+                  </p>
+                </div>
+              </a>
+            </div>
 
             {/* Contact Form */}
             <div className="bg-gray-800/50 backdrop-blur-sm rounded-xl p-8 border border-gray-700/50">
@@ -360,7 +363,14 @@ const Home = () => {
             </button>
           </div>
           <p className="text-gray-500 text-sm mt-6">
-            © {new Date().getFullYear()} Global Trading Academy. All rights reserved.
+            © {new Date().getFullYear()} Global Trading Academy. All rights
+            reserved.{" "}
+            <Link
+              href="/privacy-policy"
+              className="text-blue-600 hover:underline"
+            >
+              Privacy Policy
+            </Link>
           </p>
         </div>
       </footer>
